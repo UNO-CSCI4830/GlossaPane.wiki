@@ -51,18 +51,11 @@ backlog and package READMEs.
 
 ## Additional Development Contributions
 
-During the final development stage, Pedro took
-responsibility for the remaining UI and overlay
-functionality originally assigned to Emanuel
-(FR5, FR16, FR17 and FR18).
+During the final development stage, Pedro took responsibility for the remaining UI and overlay functionality originally assigned to Emanuel (FR5, FR16, FR17 and FR18).
 
-Pedro implemented and integrated these features with
-AI assistance, corrected the integration compilation
-error, added Apple Translation and OpenAI providers,
-and ran all 123 automated tests successfully.
+Pedro integrated these features, corrected the integration compilation error, added Apple Translation and OpenAI providers, and successfully ran all 123 automated tests on the final main branch.
 
-Some original acceptance criteria remain incomplete
-or require additional manual verification.
+Some original acceptance criteria remain incomplete or require additional manual verification.
 
 ### Implementation Evidence
 
