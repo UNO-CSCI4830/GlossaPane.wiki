@@ -1,0 +1,3 @@
+During the final development stage, Pedro took responsibility for the remaining user interface and overlay functionality originally assigned to Emanuel, including FR5, FR16, FR17 and FR18. Pedro implemented and integrated these features with AI assistance, resolved the integration compilation error, added Apple Translation and OpenAI providers, and successfully ran all 123 automated tests on the final main branch.
+
+These additional contributions are documented in PR #37 and commit 19e6964. Some original acceptance criteria remain partially implemented or require further manual verification.
